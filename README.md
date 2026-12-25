@@ -2,7 +2,7 @@
 
 ![make.fun competition](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899.svg)
 ![rank](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/jephanz/pump-6h-sprint-dec25-20261225/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-20261225/jephanz/pump-6h-sprint-dec25-20261225/reward.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/jephanz/pump-6h-sprint-dec25-20261225/reward.svg)
 
 Entry for the [make.fun](https://make.fun) competition
 "Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid"
